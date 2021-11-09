@@ -1,13 +1,13 @@
 # Feature List
 
-    1. Creating a new account (authentication)
+    ## 1. Creating a new account (authentication)
         - Users can sign up, log in, and log out.
         - Users can use a demo log in to try out the site.
         - Users can't use certain features without logging in.
         - Logged in users are directed to their profile page which displays their tasks/lists.
         - Logged out users are directed to a log in page.
 
-    2. Tasks
+    ## 2. Tasks
         - Logged in users can create a task with the following attributes:
             - Assigned to a specific list
             - Name/description
@@ -21,7 +21,7 @@
         - Logged in users can delete a task
         - Logged in users can access deleted tasks in the trash (bonus?)
 
-    3. Lists
+    ## 3. Lists
         - Logged in users can create a new list
         - Logged in users can view the tasks in each of their lists
             - Types of lists:
