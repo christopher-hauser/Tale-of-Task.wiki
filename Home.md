@@ -1,4 +1,5 @@
-Features:
+# Feature List
+
     1. Creating a new account (authentication)
         - Users can sign up, log in, and log out.
         - Users can use a demo log in to try out the site.
