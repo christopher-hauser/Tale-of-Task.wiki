@@ -4,7 +4,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Lists
   * A logged in user can remove a task from a list of tasks without causing a refresh/redirect.
-  ``` DELETE /tasks/:taskId ```
+    * ``` DELETE /tasks/:taskId ```
 
 
 
