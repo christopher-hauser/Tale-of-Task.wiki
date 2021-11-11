@@ -27,6 +27,6 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Users
   * A logged in user can view their profile.
-     * ``` GET /users/:id/profile
+     * ``` GET /users/:id/profile```
 
 
