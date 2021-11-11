@@ -25,6 +25,8 @@ This web app uses the following API routes to dynamically update the page to cre
   * A logged in user can view all of the tasks within a list without causing a refresh/redirect.
      * ``` GET /lists/:listId/tasks/```
 
-
+## Users
+  * A logged in user can view their profile.
+     * ``` GET /users/:id/profile
 
 
