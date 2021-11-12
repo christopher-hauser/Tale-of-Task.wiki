@@ -31,4 +31,4 @@ This page displays a user's lists and the tasks within them, as well as a naviga
 ### User profile page
 This page display a users information, including their current level, experience, avatar, and personalization options.
   * ```GET /users/:userId```
-  * ```PUT /users/:userId```
+  * ```POST/users/:userId```
