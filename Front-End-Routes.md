@@ -16,7 +16,7 @@ This page displays a signup form.
 ### Home page
 This page displays a user's lists and the tasks within them, as well as a navigation bar for signing out, logging in, and viewing their profile. This is also where a user can add, edit, and delete both their tasks and lists. If a user is not logged in, it automatically directs the user to the log in page (with a link to sign up).
   * ```GET /```
-  * ```GET /tasks/:taskId
+  * ```GET /tasks/:taskId```
 
   * ```POST /tasks```
   * ```PUT /tasks/:taskId```
@@ -29,4 +29,6 @@ This page displays a user's lists and the tasks within them, as well as a naviga
 
 ## ```/profile```
 ### User profile page
-This page display a users 
+This page display a users information, including their current level, experience, avatar, and personalization options.
+  * ```GET /users/:userId```
+  * ```PUT /users/:userId```
