@@ -20,6 +20,5 @@ This page displays a user's lists and the tasks within them, as well as a naviga
 
 ## ```/profile```
 ### User profile page
-This page display a users information, including their current level, experience, avatar, and personalization options.
-  * ```GET /users/:userId```
-  * ```POST/users/:userId```
+This page display a users information, including their current level, experience, avatar, and personalization options for a logged in user.
+  * ```GET /profile```
