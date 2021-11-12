@@ -15,7 +15,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 
 ## Lists
-   *  A logged in user can create a new list to add tasks to without causing a refresh/redirect.
+  *  A logged in user can create a new list to add tasks to without causing a refresh/redirect.
      * ``` POST /lists/```
 
   *  A logged in user can remove or edit a list without causing a refresh/redirect.
