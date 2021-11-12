@@ -30,3 +30,13 @@
 | id | int | not null, primary key | 
 | name | varchar | not null |
 | userId | int | not null, references Users |
+
+## ```subtasks```
+| column name   | data type     | details  |
+| ------------- |:-------------:| --------:|
+| id | int | not null, primary key | 
+| description | varchar | not null | 
+| taskId | int | not null, references Task | 
+| dueDate | date | |
+| estimatedTime | int | |
+| importance | int | |
