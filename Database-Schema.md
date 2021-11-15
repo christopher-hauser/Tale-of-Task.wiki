@@ -40,3 +40,4 @@
 | dueDate | date | |
 | estimatedTime | int | |
 | importance | int | |
+| completed| boolean | |
